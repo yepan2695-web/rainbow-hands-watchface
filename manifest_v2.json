@@ -6,12 +6,11 @@
     "description": "20 道彩带随不同屏幕形态向中心收拢，提供 A 等比收拢与 B 等距内收两种轮廓、四组固定色序及自动轮换。轻点彩带可触发起伏回弹；息屏保留暗色彩带和时分针。\n\n**三种屏幕形态 · 七款设备**\n- 小米手环 10 / 11（标准版及 NFC 版）：212 × 520，胶囊轮廓。\n- 小米手环 9 Pro：336 × 480，独立安装包，彩带与指针按宽屏重绘。\n- 小米手环 10 Pro：336 × 480，独立安装包，针对机型圆角及系统缩略图适配。\n- REDMI Watch 6：432 × 514，圆角方屏布局，宽屏彩带与指针重新适配。\n\n长按切换轮廓及色序，自动档重新亮屏轮换颜色。新增三款宽屏安装包已通过离线回读、动效与息屏模拟检查，真机表现以实际设备和固件为准；请严格选择对应机型，不要混装两个 Pro 包。\n\n个人表盘适配设计，参考 Apple Watch 原生 Pride Analog 表盘，非官方联名。相关权利归属权利人，与 Apple、AstroBox、小米均无官方合作关系。购买后绑定对应爱发电账号即可安装。",
     "preview": [
       "media/04-REDMI-Watch-6-棚拍动图.webp",
-      "media/02-Band9Pro-棚拍动图.webp",
-      "media/03-Band10Pro-棚拍动图.webp",
       "media/01.webp",
       "media/02.webp",
-      "media/04.webp",
-      "media/03.webp",
+      "media/03-Band10Pro-棚拍动图.webp",
+      "media/04-息屏 · 三种屏形.webp",
+      "media/03-外圈配色 · 七机型.webp",
       "media/05-ip-notice.webp"
     ],
     "icon": "media/icon.webp",
